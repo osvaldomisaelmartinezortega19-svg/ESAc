@@ -1,0 +1,9 @@
+# Originales pesados y datos personales: no se suben al repositorio
+LOGOS-ORIGINALES/
+*.csv
+respuestas*.xlsx
+# Archivos del sistema y de Python
+__pycache__/
+.DS_Store
+Thumbs.db
+node_modules/

@@ -1,0 +1,46 @@
+[
+  {
+    "titulo": "El vuelo de la garza",
+    "fecha": "2026-11-27",
+    "hora": "18:00",
+    "lugar": "Casa de cultura",
+    "duracion": "105 min",
+    "sinopsis": "Una fotógrafa regresa a su pueblo y descubre que la laguna guarda más historias de las que recordaba.",
+    "cartel": "assets/peliculas/c1.svg",
+    "genero": "Drama",
+    "entrada": "Gratis"
+  },
+  {
+    "titulo": "Noches de lluvia",
+    "fecha": "2026-12-04",
+    "hora": "18:30",
+    "lugar": "Casa de cultura",
+    "duracion": "92 min",
+    "sinopsis": "Cuatro vecinos quedan atrapados en una cafetería durante una tormenta y se cuentan sus secretos.",
+    "cartel": "assets/peliculas/c2.svg",
+    "genero": "Drama coral",
+    "entrada": "$20"
+  },
+  {
+    "titulo": "Cartas al río",
+    "fecha": "2026-12-11",
+    "hora": "18:00",
+    "lugar": "Casa de cultura",
+    "duracion": "118 min",
+    "sinopsis": "Una niña escribe cartas que flotan río abajo y alguien, muy lejos, comienza a responderlas.",
+    "cartel": "assets/peliculas/c3.svg",
+    "genero": "Aventura",
+    "entrada": "Gratis"
+  },
+  {
+    "titulo": "La última función",
+    "fecha": "2026-12-18",
+    "hora": "19:00",
+    "lugar": "Casa de cultura",
+    "duracion": "100 min",
+    "sinopsis": "El dueño de un cine de barrio intenta salvar su sala con una proyección inolvidable.",
+    "cartel": "assets/peliculas/c4.svg",
+    "genero": "Comedia",
+    "entrada": "$20"
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "nombre": "Valeria Ortiz",
+    "area": "Bachillerato",
+    "cargo": "Representante de Bachillerato",
+    "telefono": "+52 771 555 0201",
+    "correo": "valeria.ortiz@ejemplo.com",
+    "foto": "assets/logos/r1.svg"
+  },
+  {
+    "nombre": "Diego Ramírez",
+    "area": "Derecho",
+    "cargo": "Representante de Derecho",
+    "telefono": "+52 771 555 0202",
+    "correo": "diego.ramirez@ejemplo.com",
+    "foto": "assets/logos/r2.svg"
+  },
+  {
+    "nombre": "Camila Soto",
+    "area": "Psicología",
+    "cargo": "Representante de Psicología",
+    "telefono": "+52 771 555 0203",
+    "correo": "camila.soto@ejemplo.com",
+    "foto": "assets/logos/r3.svg"
+  },
+  {
+    "nombre": "Emilio Vargas",
+    "area": "Diseño gráfico",
+    "cargo": "Representante de Diseño gráfico",
+    "telefono": "+52 771 555 0204",
+    "correo": "emilio.vargas@ejemplo.com",
+    "foto": "assets/logos/r4.svg"
+  },
+  {
+    "nombre": "Renata Luna",
+    "area": "Creación de empresas",
+    "cargo": "Representante de Creación de empresas",
+    "telefono": "+52 771 555 0205",
+    "correo": "renata.luna@ejemplo.com",
+    "foto": "assets/logos/r5.svg"
+  }
+]
